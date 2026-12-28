@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Walimatulurus Aini &amp; Abdelrhman</title>
+<meta property="og:title" content="Walimatulurus Aini &amp; Abdelrhman">
+<meta property="og:description" content="Sabtu, 30 Januari 2027, Putra Event Space, Kulai">
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--biru:#c3d7ea;--biru-tua:#3f5f80;--krim:#fbf6ec;--gading:#fffdf6;--emas:#b7975a;--teks:#34465a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;line-height:1.55;color:var(--teks);background:var(--biru);text-align:center}
+body.tutup{overflow:hidden}
+main{max-width:520px;margin:auto;background:var(--krim);overflow:hidden}
+section{padding:52px 24px;position:relative}
+section:nth-of-type(even){background:linear-gradient(180deg,var(--gading),#e8f0f8,var(--gading))}
+h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:2.3rem;color:var(--biru-tua);margin-bottom:16px;line-height:1.2}
+.arab{font-family:'Amiri',serif;direction:rtl;font-size:1.65rem;line-height:2.1}
+.nama{font-family:'Great Vibes',cursive;font-size:2.5rem;line-height:1.25;color:var(--biru-tua)}
+.kecil{font-size:.9rem;opacity:.8}
+.garis{width:110px;height:1px;background:var(--emas);margin:22px auto}
+.kad{background:var(--gading);border:1px solid var(--emas);border-radius:140px 140px 18px 18px;padding:52px 20px 28px;box-shadow:0 10px 30px #3f5f8022}
+button,.btn{font:inherit;font-weight:600;display:inline-block;border:1px solid var(--emas);background:var(--biru-tua);color:#fff;border-radius:40px;padding:10px 24px;margin:6px 4px;cursor:pointer;text-decoration:none}
+.btn.cerah,button.cerah{background:var(--gading);color:var(--biru-tua)}
+button:disabled{opacity:.55;cursor:wait}
+:focus-visible{outline:3px solid var(--emas);outline-offset:2px}
+#kulit{position:fixed;inset:0;z-index:20;background:linear-gradient(#b9d0e8,#fbf6ec 75%);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px;transition:opacity .8s,visibility .8s}
+#kulit.hilang{opacity:0;visibility:hidden}
+#istana{width:min(330px,90%);margin:8px auto 14px;display:block}
+.kira{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.kira div{background:var(--gading);border:1px solid var(--emas);border-radius:14px;padding:12px 2px}
+.kira b{display:block;font-size:2rem;color:var(--biru-tua);font-variant-numeric:tabular-nums}
+form{display:grid;gap:10px;text-align:left}
+input,select,textarea{font:inherit;width:100%;padding:11px 14px;border:1px solid #9fb8d1;border-radius:12px;background:#fff;color:var(--teks)}
+form button{justify-self:center}
+.status{min-height:1.5em;text-align:center;font-weight:600}
+#senarai{list-style:none;max-height:420px;overflow-y:auto;margin-top:18px;display:grid;gap:10px}
+#senarai li{background:var(--gading);border:1px solid #d9c9a5;border-radius:14px;padding:14px;overflow-wrap:anywhere;white-space:pre-line}
+#senarai strong{display:block;color:var(--biru-tua)}
+iframe{width:100%;height:260px;border:0;border-radius:16px;margin:14px 0}
+#gambar{width:100%;border-radius:16px;border:1px solid var(--emas);margin-bottom:14px}
+#muzik{position:fixed;right:14px;bottom:14px;z-index:10}
+#demo{background:#fff1c9;padding:10px;font-size:.9rem;font-weight:600}
+.kelopak{position:fixed;top:-20px;width:11px;height:15px;border-radius:70% 0 70% 0;pointer-events:none;z-index:5;opacity:.75;animation:jatuh linear infinite}
+@keyframes jatuh{to{transform:translate(60px,105vh) rotate(420deg)}}
+@media (prefers-reduced-motion:reduce){.kelopak{display:none}html{scroll-behavior:auto}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body class="tutup">
+
+<div id="kulit">
+  <p>Walimatulurus</p>
+  <p class="nama">Aini &amp; Abdelrhman</p>
+  <div class="garis"></div>
+  <p>30 . 01 . 2027</p>
+  <button id="buka">Buka Jemputan</button>
+</div>
+
+<main>
+<div id="demo" hidden>MOD PERCUBAAN: RSVP dan ucapan belum dihantar kepada keluarga. Sambungkan Firebase dahulu.</div>
+
+<section>
+  <div class="kad">
+    <p class="arab" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <p class="arab" lang="ar">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+    <p class="kecil">(Surah Ar-Rum, 30:21)</p>
+    <svg id="istana" viewBox="0 0 320 190" aria-hidden="true">
+      <g fill="#c3d7ea" stroke="#b7975a" stroke-width="1.2">
+        <path d="M60 170V90h34v80zM226 170V90h34v80zM100 170V110h120v60zM132 110V62h56v48z"/>
+        <path fill="#8fadcc" d="M55 92L77 40l22 52zM221 92l22-52 22 52zM127 64L160 8l33 56zM100 112l16-30 16 30zM188 112l16-30 16 30z"/>
+        <path fill="#fffdf6" d="M145 170v-30a15 15 0 0 1 30 0v30zM72 125v-12a5 5 0 0 1 10 0v12zM238 125v-12a5 5 0 0 1 10 0v12zM155 95V82a5 5 0 0 1 10 0v13z"/>
+      </g>
+      <g fill="#fffdf6" stroke="#b7975a">
+        <circle cx="30" cy="172" r="14"/><circle cx="55" cy="178" r="10"/><circle cx="290" cy="172" r="14"/><circle cx="265" cy="178" r="10"/><circle cx="112" cy="178" r="8"/><circle cx="208" cy="178" r="8"/>
+      </g>
+    </svg>
+    <p>Dengan penuh kesyukuran, kami</p>
+    <p><strong>Ishak Bin Pardi<br>&amp;<br>Ragayah Binti Ab Karim</strong></p>
+    <p>menjemput Dato' / Datin / Tuan / Puan / Encik / Cik<br>ke majlis perkahwinan puteri kami</p>
+    <div class="garis"></div>
+    <p class="nama">Nur Aini Farhani<br>Binti Ishak</p>
+    <p class="nama">&amp;</p>
+    <p class="nama">Abdelrhman Saieed<br>Mohammed Elkhawaga</p>
+  </div>
+</section>
+
+<section>
+  <h2>Menghitung Hari</h2>
+  <div class="kira" id="kira">
+    <div><b id="h">0</b>Hari</div><div><b id="j">0</b>Jam</div><div><b id="m">0</b>Minit</div><div><b id="s">0</b>Saat</div>
+  </div>
+  <p id="tiba" hidden>Hari bahagia telah tiba. Alhamdulillah.</p>
+</section>
+
+<section>
+  <h2>Butiran Majlis</h2>
+  <p><strong>Sabtu, 30 Januari 2027</strong><br>bersamaan 21 Syaaban 1448H</p>
+  <p>Jamuan: 11.00 pagi - 4.00 petang<br>Bersanding: 12.30 tengah hari</p>
+  <button id="kalendar" class="cerah">Simpan Tarikh</button>
+</section>
+
+<section>
+  <h2>Lokasi</h2>
+  <img id="gambar" src="gambar-dewan.jpg" alt="Bangunan Putra Event Space" hidden>
+  <p><strong>Putra Event Space</strong><br>No. 17443 &amp; 17444, Jalan Puyuh 10,<br>Bandar Putra, 81000 Kulai, Johor</p>
+  <iframe title="Peta Putra Event Space" loading="lazy" src="https://www.google.com/maps?q=1.6792574,103.6420331&z=16&output=embed"></iframe>
+  <a class="btn" target="_blank" rel="noopener" href="https://waze.com/ul?ll=1.6792574,103.6420331&navigate=yes">Waze</a>
+  <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=1.6792574,103.6420331&query_place_id=ChIJP318sWh72jER-K153sor6II">Google Maps</a><br>
+  <a class="btn cerah" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Kulai,+Johor&destination=1.6792574,103.6420331">Dari Kulai</a>
+  <a class="btn cerah" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Kota+Tinggi,+Johor&destination=1.6792574,103.6420331">Dari Kota Tinggi</a>
+</section>
+
+<section>
+  <h2>RSVP</h2>
+  <form id="rsvp">
+    <label>Nama<input name="nama" required maxlength="60" autocomplete="name"></label>
+    <label>Kehadiran<select name="hadir"><option value="ya">Hadir</option><option value="tidak">Tidak dapat hadir</option></select></label>
+    <label id="labelBil">Bilangan tetamu<input name="bilangan" type="number" min="1" max="10" value="1" required></label>
+    <button>Hantar RSVP</button>
+    <p class="status" role="status"></p>
+  </form>
+</section>
+
+<section>
+  <h2>Ucapan &amp; Doa</h2>
+  <form id="ucapan">
+    <label>Nama<input name="nama" required maxlength="60" autocomplete="name"></label>
+    <label>Ucapan<textarea name="ucapan" rows="3" required maxlength="300"></textarea></label>
+    <button>Hantar Ucapan</button>
+    <p class="status" role="status"></p>
+  </form>
+  <ul id="senarai" aria-live="polite"></ul>
+</section>
+
+<section>
+  <h2>Hubungi Kami</h2>
+  <p>Hidaya (Kakak): 011-6111 3124</p>
+  <a class="btn" href="tel:+601161113124">Telefon</a><a class="btn cerah" target="_blank" rel="noopener" href="https://wa.me/601161113124">WhatsApp</a>
+  <p style="margin-top:14px">Aleeya (Kakak): 019-725 3419</p>
+  <a class="btn" href="tel:+60197253419">Telefon</a><a class="btn cerah" target="_blank" rel="noopener" href="https://wa.me/60197253419">WhatsApp</a>
+</section>
+
+<section>
+  <p class="arab" lang="ar">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+  <p>Semoga Allah memberkatimu, melimpahkan keberkatan ke atasmu, dan menghimpunkan kamu berdua dalam kebaikan.</p>
+  <p class="kecil">(Riwayat Abu Daud dan At-Tirmizi)</p>
+  <div class="garis"></div>
+  <p>Kehadiran dan doa restu anda amat kami hargai</p>
+</section>
+</main>
+
+<button id="muzik" class="cerah" hidden>♫ Muzik</button>
+<audio id="lagu" src="muzik.mp3" loop preload="metadata"></audio>
+
+<script type="module">
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyCu8-ZzDGM0DVyYsDvjAIAG639-zsj-KOU",
+  authDomain: "walimatulurus-fe909.firebaseapp.com",
+  projectId: "walimatulurus-fe909",
+  storageBucket: "walimatulurus-fe909.firebasestorage.app",
+  messagingSenderId: "1010335553947",
+  appId: "1:1010335553947:web:19dcec6f4a99b5ec39293e"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+};
+
+const $ = id => document.getElementById(id);
+const lagu = $('lagu'), muzik = $('muzik'), gambar = $('gambar');
+
+$('buka').onclick = () => {
+  $('kulit').classList.add('hilang');
+  document.body.classList.remove('tutup');
+  if (!muzik.hidden) lagu.play().catch(() => {});
+};
+const adaLagu = () => muzik.hidden = false;
+lagu.readyState ? adaLagu() : lagu.addEventListener('loadedmetadata', adaLagu);
+muzik.onclick = () => lagu.paused ? lagu.play() : lagu.pause();
+const adaGambar = () => gambar.hidden = false;
+gambar.complete && gambar.naturalWidth ? adaGambar() : gambar.addEventListener('load', adaGambar);
+
+for (let i = 0; i < 14; i++) {
+  const k = document.createElement('i');
+  k.className = 'kelopak';
+  k.style.cssText = `left:${Math.random()*100}%;background:${['#fff','#c3d7ea','#f3e7cc'][i%3]};animation-duration:${9+Math.random()*9}s;animation-delay:-${Math.random()*14}s`;
+  document.body.append(k);
+}
+
+const sasaran = new Date('2027-01-30T11:00:00+08:00').getTime();
+function kira() {
+  const beza = sasaran - Date.now();
+  if (beza <= 0) { $('kira').hidden = true; $('tiba').hidden = false; return; }
+  const t = Math.floor(beza / 1000);
+  $('h').textContent = Math.floor(t / 86400);
+  $('j').textContent = Math.floor(t / 3600) % 24;
+  $('m').textContent = Math.floor(t / 60) % 60;
+  $('s').textContent = t % 60;
+}
+kira(); setInterval(kira, 1000);
+
+$('kalendar').onclick = () => {
+  const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Walimatulurus//MS','BEGIN:VEVENT','UID:aini-abdelrhman-20270130',
+    'DTSTAMP:20260101T000000Z','DTSTART:20270130T030000Z','DTEND:20270130T080000Z',
+    'SUMMARY:Walimatulurus Aini & Abdelrhman','LOCATION:Putra Event Space\\, Bandar Putra\\, Kulai','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([ics], {type:'text/calendar'}));
+  a.download = 'walimatulurus.ics';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+
+// Papar ucapan (textContent supaya kod daripada tetamu tidak dijalankan)
+function papar(list) {
+  $('senarai').replaceChildren(...list.map(u => {
+    const li = document.createElement('li'), n = document.createElement('strong');
+    n.textContent = u.nama;
+    li.append(n, u.ucapan);
+    return li;
+  }));
+}
+
+let simpan;
+async function sediakan() {
+  if (!firebaseConfig.projectId) {
+    $('demo').hidden = false;
+    const baca = () => { try { return JSON.parse(localStorage.getItem('ucapanDemo')) || []; } catch { return []; } };
+    let demo = baca();
+    papar(demo);
+    simpan = async (koleksi, data) => {
+      if (koleksi !== 'wishes') return;
+      demo.unshift(data); papar(demo);
+      try { localStorage.setItem('ucapanDemo', JSON.stringify(demo)); } catch {}
+    };
+    return;
+  }
+  const v = 'https://www.gstatic.com/firebasejs/10.12.2/';
+  const [{initializeApp}, fs] = await Promise.all([import(v + 'firebase-app.js'), import(v + 'firebase-firestore.js')]);
+  const db = fs.getFirestore(initializeApp(firebaseConfig));
+  simpan = (koleksi, data) => fs.addDoc(fs.collection(db, koleksi), {...data, masa: fs.serverTimestamp()});
+  fs.onSnapshot(
+    fs.query(fs.collection(db, 'wishes'), fs.orderBy('masa', 'desc'), fs.limit(100)),
+    snap => papar(snap.docs.map(d => d.data())),
+    () => $('ucapan').querySelector('.status').textContent = 'Ucapan tidak dapat dipaparkan buat masa ini.'
+  );
+}
+const sedia = sediakan();
+
+function borang(form, koleksi, ambil, berjaya) {
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const status = form.querySelector('.status'), butang = form.querySelector('button');
+    const data = ambil(new FormData(form));
+    if (!data.nama || data.ucapan === '') { status.textContent = 'Sila isi semua ruangan.'; return; }
+    butang.disabled = true; status.textContent = 'Menghantar...';
+    try {
+      await sedia;
+      await simpan(koleksi, data);
+      form.reset(); form.dispatchEvent(new Event('change'));
+      status.textContent = firebaseConfig.projectId ? berjaya : 'Mod percubaan: tidak dihantar kepada keluarga.';
+    } catch {
+      status.textContent = 'Gagal dihantar. Sila cuba lagi.';
+    }
+    butang.disabled = false;
+  });
+}
+borang($('rsvp'), 'rsvp', f => {
+  const hadir = f.get('hadir');
+  return {nama: f.get('nama').trim(), hadir, bilangan: hadir === 'ya' ? Number(f.get('bilangan')) : 0};
+}, 'Terima kasih! RSVP anda telah diterima.');
+borang($('ucapan'), 'wishes', f => ({nama: f.get('nama').trim(), ucapan: f.get('ucapan').trim()}), 'Terima kasih atas ucapan anda!');
+
+$('rsvp').addEventListener('change', () => {
+  const tak = $('rsvp').hadir.value === 'tidak';
+  $('labelBil').hidden = tak;
+  $('rsvp').bilangan.disabled = tak;
+});
+</script>
+</body>
+</html>
