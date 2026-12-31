@@ -626,7 +626,6 @@ iframe{
     <p class="arab" lang="ar">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
     <p class="kecil">(Surah Ar-Rum, 30:21)</p>
 
-    <!-- Taman Bunga Malam (Midnight Flower Garden) -->
     <svg class="garden-crest" viewBox="0 0 240 110" fill="none" aria-hidden="true">
       <path d="M24 88 Q120 42 216 88" stroke="#c8a96a" stroke-width="1.2" opacity="0.7"/>
       <path d="M52 86 C42 64, 56 48, 72 56" stroke="#7b9485" stroke-width="1.5" stroke-linecap="round"/>
@@ -634,19 +633,16 @@ iframe{
       <path d="M120 88 L120 46" stroke="#7b9485" stroke-width="1.6" stroke-linecap="round"/>
       <ellipse cx="96" cy="76" rx="14" ry="6" transform="rotate(-24 96 76)" fill="rgba(123,148,133,0.22)" stroke="#7b9485" stroke-width="1.1"/>
       <ellipse cx="144" cy="76" rx="14" ry="6" transform="rotate(24 144 76)" fill="rgba(123,148,133,0.22)" stroke="#7b9485" stroke-width="1.1"/>
-      <!-- Bunga tengah -->
       <circle cx="120" cy="40" r="10" fill="rgba(212,180,117,0.22)" stroke="#b9934d" stroke-width="1.2"/>
       <circle cx="110" cy="47" r="9" fill="rgba(255,253,249,0.9)" stroke="#c8a96a" stroke-width="1.1"/>
       <circle cx="130" cy="47" r="9" fill="rgba(255,253,249,0.9)" stroke="#c8a96a" stroke-width="1.1"/>
       <circle cx="113" cy="34" r="9" fill="rgba(255,253,249,0.9)" stroke="#c8a96a" stroke-width="1.1"/>
       <circle cx="127" cy="34" r="9" fill="rgba(255,253,249,0.9)" stroke="#c8a96a" stroke-width="1.1"/>
       <circle cx="120" cy="42" r="5" fill="#d4b475"/>
-      <!-- Bunga kiri & kanan -->
       <circle cx="72" cy="56" r="6" fill="rgba(212,180,117,0.28)" stroke="#b9934d" stroke-width="1.1"/>
       <circle cx="72" cy="56" r="2.5" fill="#c8a96a"/>
       <circle cx="168" cy="56" r="6" fill="rgba(212,180,117,0.28)" stroke="#b9934d" stroke-width="1.1"/>
       <circle cx="168" cy="56" r="2.5" fill="#c8a96a"/>
-      <!-- Tunas tepi -->
       <circle cx="44" cy="70" r="3.5" fill="#d4b475" opacity="0.8"/>
       <circle cx="196" cy="70" r="3.5" fill="#d4b475" opacity="0.8"/>
       <circle cx="120" cy="18" r="2.2" fill="#d4b475"/>
@@ -781,7 +777,7 @@ iframe{
   <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
   <span id="muzikTeks">Muzik</span>
 </button>
-<audio id="lagu" src="واكتمَلتْ فرْحَتي – الكليب الرسمي _ (Official Video) – WAKTAMALAT FARHATI.mp3" loop preload="metadata"></audio>
+<audio id="lagu" src="muzik.mp3" loop playsinline preload="auto"></audio>
 
 <script type="module">
 const firebaseConfig = {
@@ -794,12 +790,9 @@ const firebaseConfig = {
 };
 
 const $ = id => document.getElementById(id);
-const lagu = $('lagu'), muzikBtn = $('muzik'), muzikTeks = $('muzikTeks'), gambar = $('gambar');
+const lagu = $('lagu'), muzikBtn =$('muzik'), muzikTeks = $('muzikTeks'), gambar =$('gambar');
 
-let audioCtx = null, synthTimer = null, sedangMain = false, gunaMp3 = false;
-
-lagu.addEventListener('canplay', () => { gunaMp3 = true; });
-lagu.addEventListener('error', () => { gunaMp3 = false; });
+let audioCtx = null, synthTimer = null, sedangMain = false;
 
 const melodi = [
   [261.63, 329.63, 392.00, 493.88, 523.25, 493.88, 392.00, 329.63],
@@ -867,189 +860,4 @@ function hentiSynth() {
 function kemasUiMuzik(aktif) {
   sedangMain = aktif;
   muzikBtn.classList.toggle('main', aktif);
-  muzikTeks.textContent = aktif ? 'Henti' : 'Muzik';
-}
-
-function mulaMuzik() {
-  if (gunaMp3) {
-    lagu.play().then(() => kemasUiMuzik(true)).catch(() => {
-      mulaSynth();
-      kemasUiMuzik(true);
-    });
-  } else {
-    mulaSynth();
-    kemasUiMuzik(true);
-  }
-}
-
-function hentiMuzik() {
-  lagu.pause();
-  hentiSynth();
-  kemasUiMuzik(false);
-}
-
-muzikBtn.onclick = () => sedangMain ? hentiMuzik() : mulaMuzik();
-
-$('buka').onclick = () => {
-  $('kulit').classList.add('hilang');
-  document.body.classList.remove('tutup');
-  mulaMuzik();
-};
-
-const adaGambar = () => gambar.hidden = false;
-gambar.complete && gambar.naturalWidth ? adaGambar() : gambar.addEventListener('load', adaGambar);
-
-const cv = $('stardust'), ctx = cv.getContext('2d');
-let w, h, zarah = [];
-function saizCanvas() {
-  w = cv.width = window.innerWidth;
-  h = cv.height = window.innerHeight;
-}
-saizCanvas();
-window.addEventListener('resize', saizCanvas);
-for (let i = 0; i < 36; i++) {
-  zarah.push({
-    x: Math.random() * w,
-    y: Math.random() * h,
-    r: 0.8 + Math.random() * 1.8,
-    vx: (Math.random() - 0.5) * 0.22,
-    vy: -0.15 - Math.random() * 0.28,
-    a: 0.2 + Math.random() * 0.55,
-    p: Math.random() * Math.PI * 2
-  });
-}
-function lukisZarah() {
-  ctx.clearRect(0, 0, w, h);
-  for (const z of zarah) {
-    z.x += z.vx; z.y += z.vy; z.p += 0.025;
-    if (z.y < -10) { z.y = h + 10; z.x = Math.random() * w; }
-    if (z.x < -10) z.x = w + 10;
-    if (z.x > w + 10) z.x = -10;
-    const alpha = z.a * (0.6 + 0.4 * Math.sin(z.p));
-    ctx.beginPath();
-    ctx.arc(z.x, z.y, z.r, 0, Math.PI * 2);
-    ctx.fillStyle = `rgba(234,216,173,${alpha.toFixed(3)})`;
-    ctx.fill();
-  }
-  requestAnimationFrame(lukisZarah);
-}
-if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) lukisZarah();
-
-const obs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('nampak'); });
-}, { threshold: 0.12 });
-document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-
-const sasaran = new Date('2027-01-30T11:00:00+08:00').getTime();
-function kira() {
-  const beza = sasaran - Date.now();
-  if (beza <= 0) { $('kira').hidden = true; $('tiba').hidden = false; return; }
-  const t = Math.floor(beza / 1000);
-  $('h').textContent = Math.floor(t / 86400);
-  $('j').textContent = Math.floor(t / 3600) % 24;
-  $('m').textContent = Math.floor(t / 60) % 60;
-  $('s').textContent = t % 60;
-}
-kira(); setInterval(kira, 1000);
-
-$('kalendar').onclick = () => {
-  const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Walimatulurus//MS','BEGIN:VEVENT','UID:aini-abdelrhman-20270130',
-    'DTSTAMP:20260101T000000Z','DTSTART:20270130T030000Z','DTEND:20270130T080000Z',
-    'SUMMARY:Walimatulurus Aini & Abdelrhman','LOCATION:Putra Event Space\\, Bandar Putra\\, Kulai','END:VEVENT','END:VCALENDAR'].join('\r\n');
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([ics], {type:'text/calendar'}));
-  a.download = 'walimatulurus.ics';
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-};
-
-function papar(list) {
-  $('sUcapan').textContent = list.length;
-  $('senarai').replaceChildren(...list.map(u => {
-    const li = document.createElement('li'), n = document.createElement('strong');
-    n.textContent = u.nama;
-    li.append(n, u.ucapan);
-    return li;
-  }));
-}
-
-function statistik(list) {
-  $('sRsvp').textContent = list.length;
-  $('sTetamu').textContent = list.reduce((n, r) => n + (r.hadir === 'ya' ? r.bilangan : 0), 0);
-  $('sTidak').textContent = list.filter(r => r.hadir === 'tidak').length;
-}
-
-let simpan;
-async function sediakan() {
-  if (!firebaseConfig.projectId) {
-    $('demo').hidden = false;
-    const baca = k => { try { return JSON.parse(localStorage.getItem(k)) || []; } catch { return []; } };
-    let demoUcapan = baca('ucapanDemo');
-    let demoRsvp = baca('rsvpDemo');
-    papar(demoUcapan);
-    statistik(demoRsvp);
-    simpan = async (koleksi, data) => {
-      if (koleksi === 'rsvp') {
-        demoRsvp.push(data);
-        statistik(demoRsvp);
-        try { localStorage.setItem('rsvpDemo', JSON.stringify(demoRsvp)); } catch {}
-        return;
-      }
-      demoUcapan.unshift(data);
-      papar(demoUcapan);
-      try { localStorage.setItem('ucapanDemo', JSON.stringify(demoUcapan)); } catch {}
-    };
-    return;
-  }
-  const v = 'https://www.gstatic.com/firebasejs/10.12.2/';
-  const [{initializeApp}, fs] = await Promise.all([import(v + 'firebase-app.js'), import(v + 'firebase-firestore.js')]);
-  const db = fs.getFirestore(initializeApp(firebaseConfig));
-  simpan = (koleksi, data) => {
-    const masa = fs.serverTimestamp();
-    if (koleksi !== 'rsvp') return fs.addDoc(fs.collection(db, koleksi), {...data, masa});
-    const kumpulan = fs.writeBatch(db);
-    kumpulan.set(fs.doc(fs.collection(db, 'rsvp')), {...data, masa});
-    kumpulan.set(fs.doc(fs.collection(db, 'kiraan')), {hadir: data.hadir, bilangan: data.bilangan, masa});
-    return kumpulan.commit();
-  };
-  fs.onSnapshot(fs.collection(db, 'kiraan'), snap => statistik(snap.docs.map(d => d.data())), () => {});
-  fs.onSnapshot(
-    fs.query(fs.collection(db, 'wishes'), fs.orderBy('masa', 'desc')),
-    snap => papar(snap.docs.map(d => d.data())),
-    () => $('ucapan').querySelector('.status').textContent = 'Ucapan tidak dapat dipaparkan buat masa ini.'
-  );
-}
-const sedia = sediakan();
-
-function borang(form, koleksi, ambil, berjaya) {
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    const status = form.querySelector('.status'), butang = form.querySelector('button');
-    const data = ambil(new FormData(form));
-    if (!data.nama || data.ucapan === '') { status.textContent = 'Sila isi semua ruangan.'; return; }
-    butang.disabled = true; status.textContent = 'Menghantar...';
-    try {
-      await sedia;
-      await simpan(koleksi, data);
-      form.reset(); form.dispatchEvent(new Event('change'));
-      status.textContent = firebaseConfig.projectId ? berjaya : 'Mod percubaan: tidak dihantar kepada keluarga.';
-    } catch {
-      status.textContent = 'Gagal dihantar. Sila cuba lagi.';
-    }
-    butang.disabled = false;
-  });
-}
-borang($('rsvp'), 'rsvp', f => {
-  const hadir = f.get('hadir');
-  return {nama: f.get('nama').trim(), hadir, bilangan: hadir === 'ya' ? Number(f.get('bilangan')) : 0};
-}, 'Terima kasih! RSVP anda telah diterima.');
-borang($('ucapan'), 'wishes', f => ({nama: f.get('nama').trim(), ucapan: f.get('ucapan').trim()}), 'Terima kasih atas ucapan anda!');
-
-$('rsvp').addEventListener('change', () => {
-  const tak = $('rsvp').hadir.value === 'tidak';
-  $('labelBil').hidden = tak;
-  $('rsvp').bilangan.disabled = tak;
-});
-</script>
-</body>
-</html>
+  muzikTeks.textContent = aktif ? 'Henti' :
