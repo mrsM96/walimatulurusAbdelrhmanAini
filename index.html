@@ -4,41 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Walimatulurus Aini &amp; Abdelrhman</title>
+<title>Walimatulurus Farhani &amp; Abdelrhman</title>
 <meta property="og:title" content="Walimatulurus Aini &amp; Abdelrhman">
 <meta property="og:description" content="Sabtu, 30 Januari 2027, Putra Event Space, Kulai">
-<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
 :root{
-  --midnight:#0a1224;
-  --midnight-soft:#13203d;
-  --navy:#1b2c4e;
-  --royal:#2a4270;
+  --midnight:#070e1d;
+  --midnight-mid:#0d1b36;
+  --midnight-soft:#14254a;
   --ivory:#faf7f0;
-  --offwhite:#f3efe6;
-  --pearl:#fffdf9;
-  --gold:#c8a96a;
-  --gold-light:#e8d6a8;
-  --gold-dim:rgba(200,169,106,0.38);
-  --teks:#1e2b45;
+  --pearl:#f4efe6;
+  --white-soft:#fffdf9;
+  --gold:#d4b475;
+  --gold-light:#ead8ad;
+  --gold-deep:#a88645;
+  --gold-hair:rgba(212,180,117,0.34);
+  --gold-glow:rgba(234,216,173,0.22);
+  --sage:#7b9485;
+  --teks:#17233b;
   --teks-cerah:#f6f1e6;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
   font-family:'Cormorant Garamond',Georgia,serif;
-  font-size:19px;
-  line-height:1.65;
+  font-size:22px;
+  line-height:1.7;
   color:var(--teks);
   background:
-    radial-gradient(ellipse at 50% 0%, #1c2f57 0%, #0b1426 55%, #060b16 100%);
+    radial-gradient(ellipse at 50% 0%, #1a2d57 0%, #091327 48%, #040914 100%);
   background-attachment:fixed;
   text-align:center;
   -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
 }
 body.tutup{overflow:hidden}
 
-/* Bintang latar belakang halus di luar kad */
 body::before{
   content:'';
   position:fixed;
@@ -46,18 +48,29 @@ body::before{
   pointer-events:none;
   z-index:0;
   background-image:
-    radial-gradient(1.5px 1.5px at 12% 18%, rgba(250,247,240,.85), transparent 60%),
-    radial-gradient(1px 1px at 28% 72%, rgba(232,214,168,.8), transparent 60%),
-    radial-gradient(1.5px 1.5px at 78% 14%, rgba(250,247,240,.9), transparent 60%),
-    radial-gradient(1px 1px at 88% 64%, rgba(232,214,168,.75), transparent 60%),
-    radial-gradient(2px 2px at 18% 45%, rgba(255,253,249,.6), transparent 60%),
-    radial-gradient(1.5px 1.5px at 84% 38%, rgba(255,253,249,.65), transparent 60%);
-  opacity:.7;
-  animation:kelip 6s ease-in-out infinite alternate;
+    radial-gradient(1.4px 1.4px at 10% 15%, rgba(250,247,240,.9), transparent 60%),
+    radial-gradient(1px 1px at 22% 68%, rgba(234,216,173,.75), transparent 60%),
+    radial-gradient(1.8px 1.8px at 82% 18%, rgba(250,247,240,.85), transparent 60%),
+    radial-gradient(1px 1px at 90% 72%, rgba(234,216,173,.7), transparent 60%),
+    radial-gradient(1.6px 1.6px at 16% 42%, rgba(255,253,249,.6), transparent 60%),
+    radial-gradient(1.2px 1.2px at 86% 46%, rgba(255,253,249,.65), transparent 60%),
+    radial-gradient(1px 1px at 45% 88%, rgba(234,216,173,.65), transparent 60%),
+    radial-gradient(1.2px 1.2px at 65% 8%, rgba(250,247,240,.75), transparent 60%);
+  opacity:.72;
+  animation:kelip 7s ease-in-out infinite alternate;
 }
 @keyframes kelip{
-  from{opacity:.45}
-  to{opacity:.9}
+  from{opacity:.42}
+  to{opacity:.95}
+}
+
+#stardust{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:2;
 }
 
 main{
@@ -65,246 +78,309 @@ main{
   z-index:1;
   max-width:520px;
   margin:0 auto;
-  background:var(--ivory);
+  background:var(--midnight);
   overflow:hidden;
-  box-shadow:0 0 80px rgba(0,0,0,.65), 0 0 0 1px rgba(200,169,106,.28);
+  box-shadow:0 0 90px rgba(0,0,0,.78), 0 0 0 1px rgba(212,180,117,.26);
 }
 
 section{
-  padding:64px 26px;
+  padding:74px 28px;
   position:relative;
-  background:linear-gradient(180deg, var(--pearl) 0%, var(--ivory) 100%);
+  background:linear-gradient(180deg, var(--white-soft) 0%, var(--ivory) 55%, var(--pearl) 100%);
+  color:var(--teks);
 }
-section + section::before{
-  content:'✦';
-  position:absolute;
-  top:-12px;
-  left:50%;
-  transform:translateX(-50%);
-  color:var(--gold);
-  font-size:.95rem;
-  letter-spacing:4px;
-  background:var(--ivory);
-  padding:0 12px;
-  z-index:2;
-}
-/* Seksyen genap: nuansa Midnight Fairytale */
-section:nth-of-type(even){
+section.gelap{
   background:
-    radial-gradient(circle at 50% 0%, rgba(42,66,112,.55), transparent 65%),
-    linear-gradient(180deg, var(--midnight) 0%, var(--midnight-soft) 50%, var(--midnight) 100%);
+    radial-gradient(circle at 50% 0%, rgba(34,58,108,.48) 0%, transparent 62%),
+    radial-gradient(circle at 50% 100%, rgba(123,148,133,.12) 0%, transparent 52%),
+    linear-gradient(180deg, var(--midnight) 0%, var(--midnight-mid) 50%, var(--midnight) 100%);
   color:var(--teks-cerah);
 }
-section:nth-of-type(even)::before{
-  background:var(--midnight);
-  color:var(--gold-light);
-}
-section:nth-of-type(even) h2{
-  color:var(--gold-light);
-  text-shadow:0 2px 18px rgba(232,214,168,.25);
-}
-section:nth-of-type(even) strong{
-  color:var(--pearl);
+section + section::before{
+  content:'';
+  position:absolute;
+  top:0;
+  left:18%;
+  right:18%;
+  height:1px;
+  background:linear-gradient(90deg, transparent, var(--gold-hair), transparent);
 }
 
-/* Seksyen pertama (hero) */
+.reveal{
+  opacity:0;
+  transform:translateY(26px);
+  transition:opacity 1s cubic-bezier(.22,1,.36,1), transform 1s cubic-bezier(.22,1,.36,1);
+}
+.reveal.nampak{
+  opacity:1;
+  transform:translateY(0);
+}
+
 section:first-of-type{
-  padding:34px 18px 54px;
+  padding:36px 20px 64px;
   background:
-    radial-gradient(ellipse at 50% 0%, #233863 0%, var(--midnight) 58%, var(--midnight) 100%);
+    radial-gradient(ellipse at 50% 0%, #1c3261 0%, var(--midnight-mid) 45%, var(--midnight) 100%);
 }
 
+.label-atas{
+  font-size:.98rem;
+  font-weight:600;
+  letter-spacing:.26em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:10px;
+}
 h2{
   font-family:'Great Vibes',cursive;
   font-weight:400;
-  font-size:2.65rem;
-  color:var(--navy);
+  font-size:clamp(3.1rem, 9.5vw, 3.4rem);
+  color:var(--midnight-soft);
   margin-bottom:20px;
-  line-height:1.2;
-  letter-spacing:.5px;
+  line-height:1.18;
 }
+section.gelap h2{
+  color:var(--gold-light);
+  text-shadow:0 2px 24px rgba(234,216,173,.22);
+}
+section.gelap strong{color:var(--white-soft)}
 .arab{
   font-family:'Amiri',serif;
   direction:rtl;
-  font-size:1.75rem;
-  line-height:2.15;
-  color:var(--navy);
-}
-section:nth-of-type(even) .arab,
-section:last-of-type .arab{
-  color:var(--navy);
+  font-size:clamp(2.1rem, 6.5vw, 2.3rem);
+  line-height:2.25;
+  color:var(--midnight-soft);
 }
 .nama{
   font-family:'Great Vibes',cursive;
-  font-size:2.55rem;
-  line-height:1.25;
-  color:var(--navy);
-  text-shadow:0 1px 0 rgba(255,255,255,.8);
+  font-size:clamp(2.9rem, 9vw, 3.4rem);
+  line-height:1.22;
+  color:var(--midnight-soft);
+  text-shadow:0 1px 0 rgba(255,255,255,.75);
+}
+.nama.amp{
+  font-size:2.4rem;
+  color:var(--gold-deep);
+  margin:4px 0;
 }
 .kecil{
-  font-size:.88rem;
+  font-size:1.05rem;
   letter-spacing:.08em;
   text-transform:uppercase;
-  opacity:.72;
+  opacity:.78;
 }
+.italic{font-style:italic}
+
 .garis{
-  width:130px;
+  width:150px;
   height:1px;
   background:linear-gradient(90deg, transparent, var(--gold), transparent);
   margin:24px auto;
   position:relative;
 }
 .garis::after{
-  content:'✧';
+  content:'✿';
   position:absolute;
   top:50%;
   left:50%;
-  transform:translate(-50%,-54%);
-  background:transparent;
+  transform:translate(-50%,-52%);
   color:var(--gold);
-  font-size:.85rem;
-  padding:0 6px;
+  font-size:.82rem;
+  padding:0 10px;
 }
 
-/* Kad utama ala gerbang istana dongeng */
 .kad{
   background:
-    radial-gradient(circle at 50% 10%, #ffffff 0%, var(--ivory) 65%, var(--offwhite) 100%);
-  border:1.5px solid var(--gold);
-  border-radius:190px 190px 22px 22px;
-  padding:58px 24px 36px;
-  box-shadow:
-    0 24px 60px rgba(0,0,0,.45),
-    0 0 0 6px rgba(250,247,240,.08),
-    inset 0 0 0 5px var(--ivory),
-    inset 0 0 0 6px rgba(200,169,106,.45);
+    radial-gradient(circle at 50% 8%, #ffffff 0%, var(--ivory) 62%, var(--pearl) 100%);
+  border:1px solid var(--gold);
+  border-radius:210px 210px 20px 20px;
+  padding:66px 26px 46px;
   position:relative;
+  box-shadow:
+    0 28px 70px rgba(0,0,0,.55),
+    0 0 0 6px rgba(250,247,240,.06),
+    inset 0 0 0 5px var(--ivory),
+    inset 0 0 0 6px rgba(212,180,117,.45);
 }
 .kad::before{
   content:'';
   position:absolute;
-  inset:12px;
-  border-radius:178px 178px 14px 14px;
-  border:1px solid rgba(200,169,106,.22);
+  inset:14px;
+  border-radius:196px 196px 14px 14px;
+  border:1px solid rgba(212,180,117,.22);
   pointer-events:none;
 }
 
-/* Butang mewah */
+.panel-kaca{
+  background:linear-gradient(180deg, rgba(250,247,240,.07) 0%, rgba(250,247,240,.03) 100%);
+  border:1px solid var(--gold-hair);
+  border-radius:22px;
+  padding:32px 22px;
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  box-shadow:0 20px 50px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.12);
+  position:relative;
+}
+.panel-kaca::before{
+  content:'';
+  position:absolute;
+  inset:6px;
+  border:1px solid rgba(212,180,117,.14);
+  border-radius:17px;
+  pointer-events:none;
+}
+
+.garden-crest{
+  width:210px;
+  height:auto;
+  margin:14px auto 18px;
+  display:block;
+  filter:drop-shadow(0 8px 18px rgba(23,35,59,.14));
+}
+
 button,.btn{
   font-family:'Cormorant Garamond',Georgia,serif;
-  font-size:.98rem;
+  font-size:1.1rem;
   font-weight:600;
-  letter-spacing:.12em;
+  letter-spacing:.14em;
   text-transform:uppercase;
-  display:inline-block;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
   border:1px solid var(--gold);
-  background:linear-gradient(135deg, var(--navy) 0%, var(--royal) 50%, var(--midnight-soft) 100%);
+  background:linear-gradient(135deg, var(--midnight-soft) 0%, #1c3261 55%, var(--midnight-mid) 100%);
   color:var(--ivory);
-  border-radius:40px;
-  padding:12px 28px;
+  border-radius:50px;
+  padding:14px 30px;
   margin:8px 4px;
   cursor:pointer;
   text-decoration:none;
-  box-shadow:0 8px 22px rgba(10,18,36,.28), inset 0 1px 0 rgba(255,255,255,.18);
-  transition:transform .25s ease, box-shadow .25s ease, filter .25s ease;
+  box-shadow:0 10px 26px rgba(7,14,29,.28), inset 0 1px 0 rgba(255,255,255,.16);
+  transition:transform .28s ease, box-shadow .28s ease, filter .28s ease;
 }
 button:hover,.btn:hover{
   transform:translateY(-2px);
-  box-shadow:0 12px 28px rgba(10,18,36,.38), 0 0 16px rgba(200,169,106,.3);
+  box-shadow:0 14px 30px rgba(7,14,29,.38), 0 0 18px rgba(212,180,117,.28);
   filter:brightness(1.08);
 }
 button:active,.btn:active{transform:translateY(0)}
 .btn.cerah,button.cerah{
-  background:linear-gradient(135deg, var(--pearl) 0%, var(--offwhite) 100%);
-  color:var(--navy);
-  border:1px solid var(--gold);
-  box-shadow:0 6px 18px rgba(0,0,0,.18);
+  background:linear-gradient(135deg, var(--white-soft) 0%, var(--pearl) 100%);
+  color:var(--midnight-soft);
+  border-color:var(--gold);
+  box-shadow:0 8px 20px rgba(0,0,0,.14);
 }
-section:nth-of-type(even) button:not(.cerah),
-section:nth-of-type(even) .btn:not(.cerah){
-  background:linear-gradient(135deg, #d7bc82 0%, var(--gold) 100%);
+section.gelap button:not(.cerah),
+section.gelap .btn:not(.cerah){
+  background:linear-gradient(135deg, #e7d29f 0%, var(--gold) 55%, #be9b56 100%);
   color:var(--midnight);
   border-color:var(--gold-light);
-  box-shadow:0 8px 24px rgba(0,0,0,.35);
+  box-shadow:0 10px 26px rgba(0,0,0,.42), 0 0 20px rgba(212,180,117,.18);
+}
+section.gelap .btn.cerah,
+section.gelap button.cerah{
+  background:rgba(250,247,240,.08);
+  color:var(--gold-light);
+  border-color:var(--gold-hair);
 }
 button:disabled{opacity:.55;cursor:wait;transform:none}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 
-/* Kulit pembukaan ala Midnight Fairytale */
 #kulit{
   position:fixed;
   inset:0;
-  z-index:20;
+  z-index:30;
   background:
-    radial-gradient(ellipse at 50% 25%, rgba(62,92,150,.55) 0%, transparent 55%),
-    radial-gradient(circle at 50% 80%, rgba(200,169,106,.14) 0%, transparent 45%),
-    linear-gradient(180deg, #070d1b 0%, #101d38 55%, #080f1f 100%);
+    radial-gradient(ellipse at 50% 24%, rgba(44,74,132,.52) 0%, transparent 56%),
+    radial-gradient(circle at 50% 82%, rgba(123,148,133,.16) 0%, transparent 48%),
+    linear-gradient(180deg, #050a16 0%, #0d1b36 52%, #060c1a 100%);
   color:var(--ivory);
   display:flex;
   flex-direction:column;
   justify-content:center;
   align-items:center;
   padding:28px;
-  transition:opacity .9s ease, visibility .9s ease;
+  transition:opacity 1s cubic-bezier(.22,1,.36,1), visibility 1s;
 }
 #kulit::before{
   content:'';
   position:fixed;
-  inset:20px;
-  border:1px solid rgba(200,169,106,.35);
-  border-radius:200px 200px 20px 20px;
+  inset:18px;
+  border:1px solid rgba(212,180,117,.36);
+  border-radius:220px 220px 22px 22px;
   pointer-events:none;
-  box-shadow:inset 0 0 60px rgba(200,169,106,.06);
+  box-shadow:inset 0 0 70px rgba(212,180,117,.06);
 }
 #kulit::after{
-  content:'✦';
+  content:'';
+  position:fixed;
+  inset:26px;
+  border:1px solid rgba(212,180,117,.16);
+  border-radius:212px 212px 16px 16px;
+  pointer-events:none;
+}
+.monogram{
+  width:84px;
+  height:84px;
+  border-radius:50%;
+  border:1px solid var(--gold);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.45rem;
+  letter-spacing:.12em;
   color:var(--gold-light);
-  font-size:1.2rem;
-  margin-top:26px;
-  opacity:.7;
-  animation:denyut 2.8s ease-in-out infinite;
+  margin-bottom:22px;
+  box-shadow:0 0 36px rgba(212,180,117,.22), inset 0 0 18px rgba(212,180,117,.12);
 }
-@keyframes denyut{
-  0%,100%{opacity:.4;transform:scale(.95)}
-  50%{opacity:1;transform:scale(1.15)}
-}
-#kulit p:first-child{
-  letter-spacing:.28em;
+#kulit .sub{
+  letter-spacing:.3em;
   text-transform:uppercase;
-  font-size:.82rem;
+  font-size:1.02rem;
   color:var(--gold-light);
-  margin-bottom:8px;
+  margin-bottom:10px;
 }
 #kulit .nama{
-  font-size:clamp(2.8rem, 9vw, 3.8rem);
-  color:var(--pearl);
-  text-shadow:0 0 28px rgba(232,214,168,.42), 0 4px 12px rgba(0,0,0,.5);
+  font-size:clamp(3.2rem, 11vw, 4.4rem);
+  color:var(--white-soft);
+  text-shadow:0 0 32px rgba(234,216,173,.42), 0 6px 18px rgba(0,0,0,.55);
   margin:4px 0;
 }
-#kulit p:nth-of-type(4){
-  letter-spacing:.28em;
-  font-size:.95rem;
+#kulit .tarikh{
+  letter-spacing:.26em;
+  font-size:1.15rem;
   color:var(--ivory);
-  margin-bottom:26px;
+  margin-bottom:30px;
+  opacity:.95;
 }
-#kulit #buka{
-  background:linear-gradient(135deg, var(--ivory) 0%, #eadcb9 100%);
+#buka{
+  background:linear-gradient(135deg, #faf7f0 0%, #ead8ad 100%);
   color:var(--midnight);
   border:1px solid var(--gold-light);
-  padding:14px 36px;
-  box-shadow:0 0 30px rgba(232,214,168,.28), 0 12px 30px rgba(0,0,0,.45);
+  font-size:1.15rem;
+  padding:15px 40px;
+  box-shadow:0 0 36px rgba(234,216,173,.3), 0 14px 30px rgba(0,0,0,.5);
+  position:relative;
+  overflow:hidden;
+}
+#buka::after{
+  content:'';
+  position:absolute;
+  top:0;
+  left:-75%;
+  width:50%;
+  height:100%;
+  background:linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent);
+  transform:skewX(-25deg);
+  animation:shimmer 3.8s infinite;
+}
+@keyframes shimmer{
+  0%{left:-75%}
+  45%,100%{left:140%}
 }
 #kulit.hilang{opacity:0;visibility:hidden;pointer-events:none}
 
-/* Ilustrasi Istana */
-#istana{
-  width:min(310px, 88%);
-  margin:14px auto 18px;
-  display:block;
-  filter:drop-shadow(0 10px 18px rgba(27,44,78,.18));
-}
-
-/* Kira detik (Countdown) */
 .kira{
   display:grid;
   grid-template-columns:repeat(4,1fr);
@@ -313,63 +389,73 @@ button:disabled{opacity:.55;cursor:wait;transform:none}
 }
 .kira div{
   background:rgba(250,247,240,.06);
-  border:1px solid var(--gold-dim);
-  border-radius:18px 18px 12px 12px;
-  padding:16px 4px 12px;
-  font-size:.78rem;
-  letter-spacing:.12em;
+  border:1px solid var(--gold-hair);
+  border-radius:18px 18px 10px 10px;
+  padding:18px 4px 14px;
+  font-size:.95rem;
+  letter-spacing:.08em;
   text-transform:uppercase;
   color:var(--gold-light);
-  backdrop-filter:blur(6px);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.08);
+  backdrop-filter:blur(8px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.1);
 }
 .kira b{
   display:block;
-  font-size:2.15rem;
+  font-size:2.6rem;
   font-weight:600;
-  color:var(--pearl);
+  color:var(--white-soft);
   line-height:1.1;
-  margin-bottom:4px;
+  margin-bottom:6px;
   font-variant-numeric:tabular-nums;
 }
 
-/* Borang RSVP & Ucapan */
+.butiran-grid{
+  display:grid;
+  gap:18px;
+  margin:18px 0 24px;
+}
+.butiran-item strong{
+  display:block;
+  font-size:1.45rem;
+  color:var(--midnight-soft);
+  font-weight:600;
+}
+
 form{
   display:grid;
-  gap:14px;
+  gap:16px;
   text-align:left;
-  margin-top:6px;
+  margin-top:8px;
 }
 form label{
-  font-size:.9rem;
-  letter-spacing:.08em;
+  font-size:1.05rem;
+  letter-spacing:.1em;
   text-transform:uppercase;
   font-weight:600;
-  color:var(--navy);
+  color:var(--midnight-soft);
 }
-section:nth-of-type(even) form label{
+section.gelap form label{
   color:var(--gold-light);
 }
 input,select,textarea{
   font-family:'Cormorant Garamond',Georgia,serif;
-  font-size:1.05rem;
+  font-size:1.2rem;
   width:100%;
-  margin-top:5px;
-  padding:12px 16px;
-  border:1px solid rgba(200,169,106,.55);
-  border-radius:14px;
-  background:var(--pearl);
+  margin-top:6px;
+  padding:14px 18px;
+  border:1px solid rgba(212,180,117,.5);
+  border-radius:12px;
+  background:var(--white-soft);
   color:var(--teks);
-  transition:border-color .2s, box-shadow .2s;
+  transition:border-color .25s, box-shadow .25s;
 }
 input:focus,select:focus,textarea:focus{
   outline:none;
   border-color:var(--gold);
-  box-shadow:0 0 0 3px rgba(200,169,106,.22);
+  box-shadow:0 0 0 3px rgba(212,180,117,.22);
 }
 form button{justify-self:center;margin-top:8px}
 
-/* Statistik */
 .stat{
   display:grid;
   grid-template-columns:repeat(2,1fr);
@@ -377,33 +463,33 @@ form button{justify-self:center;margin-top:8px}
 }
 .stat div{
   background:rgba(250,247,240,.06);
-  border:1px solid var(--gold-dim);
-  border-radius:18px;
-  padding:18px 8px;
-  font-size:.82rem;
+  border:1px solid var(--gold-hair);
+  border-radius:16px;
+  padding:20px 8px;
+  font-size:.95rem;
   letter-spacing:.08em;
   text-transform:uppercase;
-  color:var(--offwhite);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.07);
+  color:var(--pearl);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08);
 }
 .stat b{
   display:block;
-  font-size:2.2rem;
+  font-size:2.7rem;
   font-weight:600;
   color:var(--gold-light);
   line-height:1.1;
-  margin-bottom:4px;
+  margin-bottom:6px;
 }
 
 .status{
   min-height:1.5em;
   text-align:center;
   font-weight:600;
-  color:var(--royal);
+  font-style:italic;
+  color:var(--midnight-soft);
 }
-section:nth-of-type(even) .status{color:var(--gold-light)}
+section.gelap .status{color:var(--gold-light)}
 
-/* Senarai Ucapan */
 #senarai{
   list-style:none;
   max-height:420px;
@@ -413,85 +499,106 @@ section:nth-of-type(even) .status{color:var(--gold-light)}
   gap:12px;
   padding-right:4px;
 }
-#senarai::-webkit-scrollbar{width:5px}
-#senarai::-webkit-scrollbar-thumb{background:var(--gold-dim);border-radius:10px}
+#senarai::-webkit-scrollbar{width:4px}
+#senarai::-webkit-scrollbar-thumb{background:var(--gold-hair);border-radius:10px}
 #senarai li{
-  background:linear-gradient(180deg, var(--pearl), var(--offwhite));
-  border:1px solid rgba(200,169,106,.45);
-  border-radius:16px;
-  padding:16px 18px;
+  background:linear-gradient(180deg, var(--white-soft), var(--pearl));
+  border:1px solid rgba(212,180,117,.42);
+  border-radius:14px;
+  padding:18px 20px;
+  font-size:1.15rem;
   text-align:left;
   overflow-wrap:anywhere;
   white-space:pre-line;
-  box-shadow:0 6px 18px rgba(10,18,36,.06);
+  box-shadow:0 8px 20px rgba(7,14,29,.06);
 }
 #senarai strong{
   display:block;
-  color:var(--navy);
-  font-size:1.08rem;
-  margin-bottom:4px;
-  border-bottom:1px solid rgba(200,169,106,.28);
+  color:var(--midnight-soft);
+  font-size:1.25rem;
+  margin-bottom:6px;
+  border-bottom:1px solid rgba(212,180,117,.26);
   padding-bottom:4px;
 }
 
-/* Peta & Gambar */
 iframe{
   width:100%;
   height:260px;
-  border:1px solid var(--gold-dim);
-  border-radius:18px;
+  border:1px solid var(--gold-hair);
+  border-radius:16px;
   margin:18px 0;
-  box-shadow:0 14px 34px rgba(0,0,0,.3);
+  box-shadow:0 16px 38px rgba(0,0,0,.38);
 }
 #gambar{
   width:100%;
-  border-radius:18px;
-  border:1px solid var(--gold-dim);
+  border-radius:16px;
+  border:1px solid var(--gold-hair);
   margin-bottom:18px;
-  box-shadow:0 12px 30px rgba(0,0,0,.28);
+  box-shadow:0 14px 32px rgba(0,0,0,.32);
 }
 
-/* Butang Muzik terapung */
+.kenalan-kad{
+  padding:16px 0;
+  border-bottom:1px solid rgba(212,180,117,.25);
+}
+.kenalan-kad:last-child{border-bottom:none}
+.kenalan-kad strong{
+  display:block;
+  font-size:1.35rem;
+  color:var(--gold-light);
+}
+
 #muzik{
   position:fixed;
   right:16px;
   bottom:16px;
-  z-index:10;
-  padding:10px 18px;
-  font-size:.82rem;
-  backdrop-filter:blur(8px);
-  box-shadow:0 10px 26px rgba(0,0,0,.35);
+  z-index:25;
+  padding:12px 20px;
+  font-size:.95rem;
+  letter-spacing:.12em;
+  background:rgba(13,27,54,.84);
+  color:var(--gold-light);
+  border:1px solid var(--gold);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  box-shadow:0 12px 28px rgba(0,0,0,.45), 0 0 18px rgba(212,180,117,.18);
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+}
+.eq{
+  display:inline-flex;
+  align-items:flex-end;
+  gap:2px;
+  height:12px;
+}
+.eq i{
+  display:block;
+  width:2px;
+  height:4px;
+  background:var(--gold-light);
+  border-radius:2px;
+  transition:height .2s;
+}
+#muzik.main .eq i:nth-child(1){animation:bar .9s ease-in-out infinite alternate}
+#muzik.main .eq i:nth-child(2){animation:bar .7s ease-in-out .2s infinite alternate}
+#muzik.main .eq i:nth-child(3){animation:bar 1.1s ease-in-out .1s infinite alternate}
+@keyframes bar{
+  from{height:3px}
+  to{height:12px}
 }
 
 #demo{
   background:var(--midnight);
   color:var(--gold-light);
-  border-bottom:1px solid var(--gold-dim);
-  padding:10px 14px;
-  font-size:.86rem;
-  font-weight:600;
+  border-bottom:1px solid var(--gold-hair);
+  padding:12px 16px;
+  font-size:.98rem;
   letter-spacing:.04em;
 }
 
-/* Kelopak & debu bintang jatuh */
-.kelopak{
-  position:fixed;
-  top:-20px;
-  width:9px;
-  height:13px;
-  border-radius:70% 0 70% 0;
-  pointer-events:none;
-  z-index:5;
-  opacity:.65;
-  filter:blur(.3px);
-  box-shadow:0 0 8px rgba(250,247,240,.55);
-  animation:jatuh linear infinite;
-}
-@keyframes jatuh{
-  to{transform:translate(55px, 105vh) rotate(420deg)}
-}
 @media (prefers-reduced-motion:reduce){
-  .kelopak,body::before,#kulit::after{display:none;animation:none}
+  body::before,#buka::after,.reveal{animation:none!important;transition:none!important;opacity:1!important;transform:none!important}
   html{scroll-behavior:auto}
 }
 [hidden]{display:none!important}
@@ -499,11 +606,14 @@ iframe{
 </head>
 <body class="tutup">
 
+<canvas id="stardust" aria-hidden="true"></canvas>
+
 <div id="kulit">
-  <p>Walimatulurus</p>
-  <p class="nama">Aini &amp; Abdelrhman</p>
+  <div class="monogram" aria-hidden="true">A&amp;A</div>
+  <p class="sub">Walimatulurus</p>
+  <p class="nama">Farhani &amp; Abdelrhman</p>
   <div class="garis"></div>
-  <p>30 . 01 . 2027</p>
+  <p class="tarikh">30 . 01 . 2027</p>
   <button id="buka">Buka Jemputan</button>
 </div>
 
@@ -511,110 +621,169 @@ iframe{
 <div id="demo" hidden>MOD PERCUBAAN: RSVP dan ucapan belum dihantar kepada keluarga. Sambungkan Firebase dahulu.</div>
 
 <section>
-  <div class="kad">
+  <div class="kad reveal">
     <p class="arab" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
     <p class="arab" lang="ar">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
     <p class="kecil">(Surah Ar-Rum, 30:21)</p>
-    <svg id="istana" viewBox="0 0 320 190" aria-hidden="true">
-      <g fill="#c3d7ea" stroke="#b7975a" stroke-width="1.2">
-        <path d="M60 170V90h34v80zM226 170V90h34v80zM100 170V110h120v60zM132 110V62h56v48z"/>
-        <path fill="#8fadcc" d="M55 92L77 40l22 52zM221 92l22-52 22 52zM127 64L160 8l33 56zM100 112l16-30 16 30zM188 112l16-30 16 30z"/>
-        <path fill="#fffdf6" d="M145 170v-30a15 15 0 0 1 30 0v30zM72 125v-12a5 5 0 0 1 10 0v12zM238 125v-12a5 5 0 0 1 10 0v12zM155 95V82a5 5 0 0 1 10 0v13z"/>
-      </g>
-      <g fill="#fffdf6" stroke="#b7975a">
-        <circle cx="30" cy="172" r="14"/><circle cx="55" cy="178" r="10"/><circle cx="290" cy="172" r="14"/><circle cx="265" cy="178" r="10"/><circle cx="112" cy="178" r="8"/><circle cx="208" cy="178" r="8"/>
-      </g>
+
+    <!-- Taman Bunga Malam (Midnight Flower Garden) -->
+    <svg class="garden-crest" viewBox="0 0 240 110" fill="none" aria-hidden="true">
+      <path d="M24 88 Q120 42 216 88" stroke="#c8a96a" stroke-width="1.2" opacity="0.7"/>
+      <path d="M52 86 C42 64, 56 48, 72 56" stroke="#7b9485" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M188 86 C198 64, 184 48, 168 56" stroke="#7b9485" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M120 88 L120 46" stroke="#7b9485" stroke-width="1.6" stroke-linecap="round"/>
+      <ellipse cx="96" cy="76" rx="14" ry="6" transform="rotate(-24 96 76)" fill="rgba(123,148,133,0.22)" stroke="#7b9485" stroke-width="1.1"/>
+      <ellipse cx="144" cy="76" rx="14" ry="6" transform="rotate(24 144 76)" fill="rgba(123,148,133,0.22)" stroke="#7b9485" stroke-width="1.1"/>
+      <!-- Bunga tengah -->
+      <circle cx="120" cy="40" r="10" fill="rgba(212,180,117,0.22)" stroke="#b9934d" stroke-width="1.2"/>
+      <circle cx="110" cy="47" r="9" fill="rgba(255,253,249,0.9)" stroke="#c8a96a" stroke-width="1.1"/>
+      <circle cx="130" cy="47" r="9" fill="rgba(255,253,249,0.9)" stroke="#c8a96a" stroke-width="1.1"/>
+      <circle cx="113" cy="34" r="9" fill="rgba(255,253,249,0.9)" stroke="#c8a96a" stroke-width="1.1"/>
+      <circle cx="127" cy="34" r="9" fill="rgba(255,253,249,0.9)" stroke="#c8a96a" stroke-width="1.1"/>
+      <circle cx="120" cy="42" r="5" fill="#d4b475"/>
+      <!-- Bunga kiri & kanan -->
+      <circle cx="72" cy="56" r="6" fill="rgba(212,180,117,0.28)" stroke="#b9934d" stroke-width="1.1"/>
+      <circle cx="72" cy="56" r="2.5" fill="#c8a96a"/>
+      <circle cx="168" cy="56" r="6" fill="rgba(212,180,117,0.28)" stroke="#b9934d" stroke-width="1.1"/>
+      <circle cx="168" cy="56" r="2.5" fill="#c8a96a"/>
+      <!-- Tunas tepi -->
+      <circle cx="44" cy="70" r="3.5" fill="#d4b475" opacity="0.8"/>
+      <circle cx="196" cy="70" r="3.5" fill="#d4b475" opacity="0.8"/>
+      <circle cx="120" cy="18" r="2.2" fill="#d4b475"/>
     </svg>
-    <p>Dengan penuh kesyukuran, kami</p>
-    <p><strong>Ishak Bin Pardi<br>&amp;<br>Ragayah Binti Ab Karim</strong></p>
-    <p>menjemput Dato' / Datin / Tuan / Puan / Encik / Cik<br>ke majlis perkahwinan puteri kami</p>
+
+    <p class="italic">Dengan penuh kesyukuran, kami</p>
+    <p style="margin:12px 0;font-size:1.3rem"><strong>Ishak Bin Pardi<br>&amp;<br>Ragayah Binti Ab Karim</strong></p>
+    <p class="italic">menjemput Dato' / Datin / Tuan / Puan / Encik / Cik<br>ke majlis perkahwinan puteri kami</p>
     <div class="garis"></div>
     <p class="nama">Nur Aini Farhani<br>Binti Ishak</p>
-    <p class="nama">&amp;</p>
+    <p class="nama amp">&amp;</p>
     <p class="nama">Abdelrhman Saieed<br>Mohammed Elkhawaga</p>
   </div>
 </section>
 
-<section>
-  <h2>Menghitung Hari</h2>
-  <div class="kira" id="kira">
-    <div><b id="h">0</b>Hari</div><div><b id="j">0</b>Jam</div><div><b id="m">0</b>Minit</div><div><b id="s">0</b>Saat</div>
-  </div>
-  <p id="tiba" hidden>Hari bahagia telah tiba. Alhamdulillah.</p>
-</section>
-
-<section>
-  <h2>Butiran Majlis</h2>
-  <p><strong>Sabtu, 30 Januari 2027</strong><br>bersamaan 21 Syaaban 1448H</p>
-  <p>Jamuan: 11.00 pagi - 4.00 petang<br>Bersanding: 12.30 tengah hari</p>
-  <button id="kalendar" class="cerah">Simpan Tarikh</button>
-</section>
-
-<section>
-  <h2>Lokasi</h2>
-  <img id="gambar" src="gambar-dewan.jpg" alt="Bangunan Putra Event Space" hidden>
-  <p><strong>Putra Event Space</strong><br>No. 17443 &amp; 17444, Jalan Puyuh 10,<br>Bandar Putra, 81000 Kulai, Johor</p>
-  <iframe title="Peta Putra Event Space" loading="lazy" src="https://www.google.com/maps?q=1.6792574,103.6420331&z=16&output=embed"></iframe>
-  <a class="btn" target="_blank" rel="noopener" href="https://waze.com/ul?ll=1.6792574,103.6420331&navigate=yes">Waze</a>
-  <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=1.6792574,103.6420331&query_place_id=ChIJP318sWh72jER-K153sor6II">Google Maps</a><br>
-  <a class="btn cerah" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Kulai,+Johor&destination=1.6792574,103.6420331">Dari Kulai</a>
-  <a class="btn cerah" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Kota+Tinggi,+Johor&destination=1.6792574,103.6420331">Dari Kota Tinggi</a>
-</section>
-
-<section>
-  <h2>RSVP</h2>
-  <form id="rsvp">
-    <label>Nama<input name="nama" required maxlength="60" autocomplete="name"></label>
-    <label>Kehadiran<select name="hadir"><option value="ya">Hadir</option><option value="tidak">Tidak dapat hadir</option></select></label>
-    <label id="labelBil">Bilangan tetamu<input name="bilangan" type="number" min="1" max="10" value="1" required></label>
-    <button>Hantar RSVP</button>
-    <p class="status" role="status"></p>
-  </form>
-</section>
-
-<section>
-  <h2>Statistik</h2>
-  <div class="stat">
-    <div><b id="sUcapan">-</b>Ucapan</div>
-    <div><b id="sRsvp">-</b>RSVP diterima</div>
-    <div><b id="sTetamu">-</b>Jumlah tetamu hadir</div>
-    <div><b id="sTidak">-</b>Tidak dapat hadir</div>
+<section class="gelap">
+  <div class="panel-kaca reveal">
+    <p class="label-atas">Detik Yang Dinanti</p>
+    <h2>Menghitung Hari</h2>
+    <div class="kira" id="kira">
+      <div><b id="h">0</b>Hari</div><div><b id="j">0</b>Jam</div><div><b id="m">0</b>Minit</div><div><b id="s">0</b>Saat</div>
+    </div>
+    <p id="tiba" class="italic" hidden>Hari bahagia telah tiba. Alhamdulillah.</p>
   </div>
 </section>
 
 <section>
-  <h2>Ucapan &amp; Doa</h2>
-  <form id="ucapan">
-    <label>Nama<input name="nama" required maxlength="60" autocomplete="name"></label>
-    <label>Ucapan<textarea name="ucapan" rows="3" required maxlength="300"></textarea></label>
-    <button>Hantar Ucapan</button>
-    <p class="status" role="status"></p>
-  </form>
-  <ul id="senarai" aria-live="polite"></ul>
+  <div class="reveal">
+    <p class="label-atas">Atur Cara &amp; Tarikh</p>
+    <h2>Butiran Majlis</h2>
+    <div class="garis"></div>
+    <div class="butiran-grid">
+      <div class="butiran-item">
+        <strong>Sabtu, 30 Januari 2027</strong>
+        <span class="italic">bersamaan 21 Syaaban 1448H</span>
+      </div>
+      <div class="butiran-item">
+        <p>Jamuan: 11.00 pagi - 4.00 petang<br>Bersanding: 12.30 tengah hari</p>
+      </div>
+    </div>
+    <button id="kalendar" class="cerah">Simpan Tarikh</button>
+  </div>
+</section>
+
+<section class="gelap">
+  <div class="reveal">
+    <p class="label-atas">Destinasi Majlis</p>
+    <h2>Lokasi</h2>
+    <img id="gambar" src="gambar-dewan.jpg" alt="Bangunan Putra Event Space" hidden>
+    <p><strong>Putra Event Space</strong><br>No. 17443 &amp; 17444, Jalan Puyuh 10,<br>Bandar Putra, 81000 Kulai, Johor</p>
+    <iframe title="Peta Putra Event Space" loading="lazy" src="https://www.google.com/maps?q=1.6792574,103.6420331&z=16&output=embed"></iframe>
+    <a class="btn" target="_blank" rel="noopener" href="https://waze.com/ul?ll=1.6792574,103.6420331&navigate=yes">Waze</a>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=1.6792574,103.6420331&query_place_id=ChIJP318sWh72jER-K153sor6II">Google Maps</a><br>
+    <a class="btn cerah" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Kulai,+Johor&destination=1.6792574,103.6420331">Dari Kulai</a>
+    <a class="btn cerah" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Kota+Tinggi,+Johor&destination=1.6792574,103.6420331">Dari Kota Tinggi</a>
+  </div>
 </section>
 
 <section>
-  <h2>Hubungi Kami</h2>
-  <p>Hidaya (Kakak): 011-6111 3124</p>
-  <a class="btn" href="tel:+601161113124">Telefon</a><a class="btn cerah" target="_blank" rel="noopener" href="https://wa.me/601161113124">WhatsApp</a>
-  <p style="margin-top:14px">Aleeya (Kakak): 019-725 3419</p>
-  <a class="btn" href="tel:+60197253419">Telefon</a><a class="btn cerah" target="_blank" rel="noopener" href="https://wa.me/60197253419">WhatsApp</a>
+  <div class="reveal">
+    <p class="label-atas">Pengesahan Kehadiran</p>
+    <h2>RSVP</h2>
+    <form id="rsvp">
+      <label>Nama<input name="nama" required maxlength="60" autocomplete="name" placeholder="Nama penuh anda"></label>
+      <label>Kehadiran<select name="hadir"><option value="ya">Hadir</option><option value="tidak">Tidak dapat hadir</option></select></label>
+      <label id="labelBil">Bilangan tetamu<input name="bilangan" type="number" min="1" max="10" value="1" required></label>
+      <button>Hantar RSVP</button>
+      <p class="status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="gelap">
+  <div class="panel-kaca reveal">
+    <p class="label-atas">Ringkasan Tetamu</p>
+    <h2>Statistik</h2>
+    <div class="stat">
+      <div><b id="sUcapan">-</b>Ucapan</div>
+      <div><b id="sRsvp">-</b>RSVP diterima</div>
+      <div><b id="sTetamu">-</b>Jumlah tetamu hadir</div>
+      <div><b id="sTidak">-</b>Tidak dapat hadir</div>
+    </div>
+  </div>
 </section>
 
 <section>
-  <p class="arab" lang="ar">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
-  <p>Semoga Allah memberkatimu, melimpahkan keberkatan ke atasmu, dan menghimpunkan kamu berdua dalam kebaikan.</p>
-  <p class="kecil">(Riwayat Abu Daud dan At-Tirmizi)</p>
-  <div class="garis"></div>
-  <p>Kehadiran dan doa restu anda amat kami hargai</p>
+  <div class="reveal">
+    <p class="label-atas">Bingkisan Kata</p>
+    <h2>Ucapan &amp; Doa</h2>
+    <form id="ucapan">
+      <label>Nama<input name="nama" required maxlength="60" autocomplete="name" placeholder="Nama anda"></label>
+      <label>Ucapan<textarea name="ucapan" rows="3" required maxlength="300" placeholder="Tuliskan doa dan ucapan buat mempelai..."></textarea></label>
+      <button>Hantar Ucapan</button>
+      <p class="status" role="status"></p>
+    </form>
+    <ul id="senarai" aria-live="polite"></ul>
+  </div>
+</section>
+
+<section class="gelap">
+  <div class="panel-kaca reveal">
+    <p class="label-atas">Pertanyaan Lanjut</p>
+    <h2>Hubungi Kami</h2>
+    <div class="kenalan-kad">
+      <strong>Hidaya (Kakak)</strong>
+      <p>011-6111 3124</p>
+      <a class="btn" href="tel:+601161113124">Telefon</a>
+      <a class="btn cerah" target="_blank" rel="noopener" href="https://wa.me/601161113124">WhatsApp</a>
+    </div>
+    <div class="kenalan-kad">
+      <strong>Aleeya (Kakak)</strong>
+      <p>019-725 3419</p>
+      <a class="btn" href="tel:+60197253419">Telefon</a>
+      <a class="btn cerah" target="_blank" rel="noopener" href="https://wa.me/60197253419">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="reveal">
+    <p class="arab" lang="ar">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+    <p class="italic" style="margin:14px 0">Semoga Allah memberkatimu, melimpahkan keberkatan ke atasmu, dan menghimpunkan kamu berdua dalam kebaikan.</p>
+    <p class="kecil">(Riwayat Abu Daud dan At-Tirmizi)</p>
+    <div class="garis"></div>
+    <p>Kehadiran dan doa restu anda amat kami hargai</p>
+    <p class="label-atas" style="margin-top:18px;margin-bottom:0">Aini &amp; Abdelrhman • 2027</p>
+  </div>
 </section>
 </main>
 
-<button id="muzik" class="cerah" hidden>♫ Muzik</button>
+<button id="muzik" aria-label="Main atau henti muzik latar">
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+  <span id="muzikTeks">Muzik</span>
+</button>
 <audio id="lagu" src="muzik.mp3" loop preload="metadata"></audio>
 
 <script type="module">
-// 1) TAMPAL KONFIGURASI FIREBASE ANDA DI SINI (lihat README.md)
 const firebaseConfig = {
   apiKey: "AIzaSyCu8-ZzDGM0DVyYsDvjAIAG639-zsj-KOU",
   authDomain: "walimatulurus-fe909.firebaseapp.com",
@@ -625,25 +794,151 @@ const firebaseConfig = {
 };
 
 const $ = id => document.getElementById(id);
-const lagu = $('lagu'), muzik = $('muzik'), gambar = $('gambar');
+const lagu = $('lagu'), muzikBtn = $('muzik'), muzikTeks = $('muzikTeks'), gambar = $('gambar');
+
+let audioCtx = null, synthTimer = null, sedangMain = false, gunaMp3 = false;
+
+lagu.addEventListener('canplay', () => { gunaMp3 = true; });
+lagu.addEventListener('error', () => { gunaMp3 = false; });
+
+const melodi = [
+  [261.63, 329.63, 392.00, 493.88, 523.25, 493.88, 392.00, 329.63],
+  [220.00, 261.63, 329.63, 392.00, 440.00, 392.00, 329.63, 261.63],
+  [174.61, 220.00, 261.63, 329.63, 349.23, 329.63, 261.63, 220.00],
+  [196.00, 246.94, 293.66, 392.00, 440.00, 392.00, 293.66, 246.94]
+];
+let barIdx = 0, noteIdx = 0;
+
+function mainNota(freq, dur, vol) {
+  if (!audioCtx) return;
+  const now = audioCtx.currentTime;
+  const osc = audioCtx.createOscillator();
+  const osc2 = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  osc.type = 'sine';
+  osc2.type = 'triangle';
+  osc.frequency.setValueAtTime(freq, now);
+  osc2.frequency.setValueAtTime(freq * 2, now);
+
+  const g2 = audioCtx.createGain();
+  g2.gain.setValueAtTime(0.08, now);
+
+  gain.gain.setValueAtTime(0.0001, now);
+  gain.gain.exponentialRampToValueAtTime(vol, now + 0.04);
+  gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+
+  osc.connect(gain);
+  osc2.connect(g2);
+  g2.connect(gain);
+  gain.connect(audioCtx.destination);
+
+  osc.start(now);
+  osc2.start(now);
+  osc.stop(now + dur + 0.05);
+  osc2.stop(now + dur + 0.05);
+}
+
+function mulaSynth() {
+  if (!audioCtx) {
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return;
+    audioCtx = new Ctx();
+  }
+  if (audioCtx.state === 'suspended') audioCtx.resume();
+  clearInterval(synthTimer);
+  synthTimer = setInterval(() => {
+    const chord = melodi[barIdx];
+    const freq = chord[noteIdx];
+    mainNota(freq, 2.2, 0.06);
+    if (noteIdx === 0) mainNota(freq / 2, 4.0, 0.045);
+    noteIdx++;
+    if (noteIdx >= chord.length) {
+      noteIdx = 0;
+      barIdx = (barIdx + 1) % melodi.length;
+    }
+  }, 520);
+}
+
+function hentiSynth() {
+  clearInterval(synthTimer);
+  synthTimer = null;
+}
+
+function kemasUiMuzik(aktif) {
+  sedangMain = aktif;
+  muzikBtn.classList.toggle('main', aktif);
+  muzikTeks.textContent = aktif ? 'Henti' : 'Muzik';
+}
+
+function mulaMuzik() {
+  if (gunaMp3) {
+    lagu.play().then(() => kemasUiMuzik(true)).catch(() => {
+      mulaSynth();
+      kemasUiMuzik(true);
+    });
+  } else {
+    mulaSynth();
+    kemasUiMuzik(true);
+  }
+}
+
+function hentiMuzik() {
+  lagu.pause();
+  hentiSynth();
+  kemasUiMuzik(false);
+}
+
+muzikBtn.onclick = () => sedangMain ? hentiMuzik() : mulaMuzik();
 
 $('buka').onclick = () => {
   $('kulit').classList.add('hilang');
   document.body.classList.remove('tutup');
-  if (!muzik.hidden) lagu.play().catch(() => {});
+  mulaMuzik();
 };
-const adaLagu = () => muzik.hidden = false;
-lagu.readyState ? adaLagu() : lagu.addEventListener('loadedmetadata', adaLagu);
-muzik.onclick = () => lagu.paused ? lagu.play() : lagu.pause();
+
 const adaGambar = () => gambar.hidden = false;
 gambar.complete && gambar.naturalWidth ? adaGambar() : gambar.addEventListener('load', adaGambar);
 
-for (let i = 0; i < 14; i++) {
-  const k = document.createElement('i');
-  k.className = 'kelopak';
-  k.style.cssText = `left:${Math.random()*100}%;background:${['#fff','#c3d7ea','#f3e7cc'][i%3]};animation-duration:${9+Math.random()*9}s;animation-delay:-${Math.random()*14}s`;
-  document.body.append(k);
+const cv = $('stardust'), ctx = cv.getContext('2d');
+let w, h, zarah = [];
+function saizCanvas() {
+  w = cv.width = window.innerWidth;
+  h = cv.height = window.innerHeight;
 }
+saizCanvas();
+window.addEventListener('resize', saizCanvas);
+for (let i = 0; i < 36; i++) {
+  zarah.push({
+    x: Math.random() * w,
+    y: Math.random() * h,
+    r: 0.8 + Math.random() * 1.8,
+    vx: (Math.random() - 0.5) * 0.22,
+    vy: -0.15 - Math.random() * 0.28,
+    a: 0.2 + Math.random() * 0.55,
+    p: Math.random() * Math.PI * 2
+  });
+}
+function lukisZarah() {
+  ctx.clearRect(0, 0, w, h);
+  for (const z of zarah) {
+    z.x += z.vx; z.y += z.vy; z.p += 0.025;
+    if (z.y < -10) { z.y = h + 10; z.x = Math.random() * w; }
+    if (z.x < -10) z.x = w + 10;
+    if (z.x > w + 10) z.x = -10;
+    const alpha = z.a * (0.6 + 0.4 * Math.sin(z.p));
+    ctx.beginPath();
+    ctx.arc(z.x, z.y, z.r, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(234,216,173,${alpha.toFixed(3)})`;
+    ctx.fill();
+  }
+  requestAnimationFrame(lukisZarah);
+}
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) lukisZarah();
+
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('nampak'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
 
 const sasaran = new Date('2027-01-30T11:00:00+08:00').getTime();
 function kira() {
@@ -668,7 +963,6 @@ $('kalendar').onclick = () => {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 };
 
-// Papar ucapan (textContent supaya kod daripada tetamu tidak dijalankan)
 function papar(list) {
   $('sUcapan').textContent = list.length;
   $('senarai').replaceChildren(...list.map(u => {
@@ -689,15 +983,21 @@ let simpan;
 async function sediakan() {
   if (!firebaseConfig.projectId) {
     $('demo').hidden = false;
-    const baca = () => { try { return JSON.parse(localStorage.getItem('ucapanDemo')) || []; } catch { return []; } };
-    let demo = baca();
-    papar(demo);
-    const kiraDemo = [];
-    statistik(kiraDemo);
+    const baca = k => { try { return JSON.parse(localStorage.getItem(k)) || []; } catch { return []; } };
+    let demoUcapan = baca('ucapanDemo');
+    let demoRsvp = baca('rsvpDemo');
+    papar(demoUcapan);
+    statistik(demoRsvp);
     simpan = async (koleksi, data) => {
-      if (koleksi === 'rsvp') { kiraDemo.push(data); statistik(kiraDemo); return; }
-      demo.unshift(data); papar(demo);
-      try { localStorage.setItem('ucapanDemo', JSON.stringify(demo)); } catch {}
+      if (koleksi === 'rsvp') {
+        demoRsvp.push(data);
+        statistik(demoRsvp);
+        try { localStorage.setItem('rsvpDemo', JSON.stringify(demoRsvp)); } catch {}
+        return;
+      }
+      demoUcapan.unshift(data);
+      papar(demoUcapan);
+      try { localStorage.setItem('ucapanDemo', JSON.stringify(demoUcapan)); } catch {}
     };
     return;
   }
@@ -707,7 +1007,6 @@ async function sediakan() {
   simpan = (koleksi, data) => {
     const masa = fs.serverTimestamp();
     if (koleksi !== 'rsvp') return fs.addDoc(fs.collection(db, koleksi), {...data, masa});
-    // RSVP penuh kekal peribadi; 'kiraan' hanya simpan angka tanpa nama
     const kumpulan = fs.writeBatch(db);
     kumpulan.set(fs.doc(fs.collection(db, 'rsvp')), {...data, masa});
     kumpulan.set(fs.doc(fs.collection(db, 'kiraan')), {hadir: data.hadir, bilangan: data.bilangan, masa});
