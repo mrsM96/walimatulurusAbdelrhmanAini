@@ -40,7 +40,6 @@ body{
 }
 body.tutup{overflow:hidden}
 
-/* Bintang & kabus malam halus di latar desktop */
 body::before{
   content:'';
   position:fixed;
@@ -64,7 +63,6 @@ body::before{
   to{opacity:.95}
 }
 
-/* Kanvas debu emas / kunang-kunang terapung */
 #stardust{
   position:fixed;
   inset:0;
@@ -74,7 +72,6 @@ body::before{
   z-index:2;
 }
 
-/* Bingkai utama mobile-first */
 main{
   position:relative;
   z-index:1;
@@ -85,7 +82,6 @@ main{
   box-shadow:0 0 90px rgba(0,0,0,.78), 0 0 0 1px rgba(212,180,117,.26);
 }
 
-/* Seksyen editorial */
 section{
   padding:74px 28px;
   position:relative;
@@ -109,7 +105,6 @@ section + section::before{
   background:linear-gradient(90deg, transparent, var(--gold-hair), transparent);
 }
 
-/* Scroll reveal halus */
 .reveal{
   opacity:0;
   transform:translateY(26px);
@@ -120,14 +115,12 @@ section + section::before{
   transform:translateY(0);
 }
 
-/* Seksyen pertama (hero gerbang) */
 section:first-of-type{
   padding:36px 20px 64px;
   background:
     radial-gradient(ellipse at 50% 0%, #1c3261 0%, var(--midnight-mid) 45%, var(--midnight) 100%);
 }
 
-/* Tipografi mewah */
 .label-atas{
   font-size:.98rem;
   font-weight:600;
@@ -176,7 +169,6 @@ section.gelap strong{color:var(--white-soft)}
 }
 .italic{font-style:italic}
 
-/* Garis hiasan emas */
 .garis{
   width:150px;
   height:1px;
@@ -195,7 +187,6 @@ section.gelap strong{color:var(--white-soft)}
   padding:0 10px;
 }
 
-/* Kad gerbang utama (Editorial Ivory Arch) */
 .kad{
   background:
     radial-gradient(circle at 50% 8%, #ffffff 0%, var(--ivory) 62%, var(--pearl) 100%);
@@ -218,7 +209,6 @@ section.gelap strong{color:var(--white-soft)}
   pointer-events:none;
 }
 
-/* Kad kaca (Glassmorphism) untuk seksyen gelap */
 .panel-kaca{
   background:linear-gradient(180deg, rgba(250,247,240,.07) 0%, rgba(250,247,240,.03) 100%);
   border:1px solid var(--gold-hair);
@@ -238,20 +228,6 @@ section.gelap strong{color:var(--white-soft)}
   pointer-events:none;
 }
 
-/* Hiasan sudut emas monoline */
-.sudut{
-  position:absolute;
-  width:28px;
-  height:28px;
-  pointer-events:none;
-  opacity:.72;
-}
-.sudut.tl{top:14px;left:14px}
-.sudut.tr{top:14px;right:14px;transform:scaleX(-1)}
-.sudut.bl{bottom:14px;left:14px;transform:scaleY(-1)}
-.sudut.br{bottom:14px;right:14px;transform:scale(-1)}
-
-/* Lambang Celestial Emas (menggantikan SVG istana) */
 .crest{
   width:118px;
   height:auto;
@@ -260,7 +236,6 @@ section.gelap strong{color:var(--white-soft)}
   filter:drop-shadow(0 6px 16px rgba(212,180,117,.26));
 }
 
-/* Butang mewah */
 button,.btn{
   font-family:'Cormorant Garamond',Georgia,serif;
   font-size:1.1rem;
@@ -310,7 +285,6 @@ section.gelap button.cerah{
 button:disabled{opacity:.55;cursor:wait;transform:none}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 
-/* Kulit pembukaan ala Midnight Fairytale */
 #kulit{
   position:fixed;
   inset:0;
@@ -406,7 +380,6 @@ button:disabled{opacity:.55;cursor:wait;transform:none}
 }
 #kulit.hilang{opacity:0;visibility:hidden;pointer-events:none}
 
-/* Kira detik (Countdown) */
 .kira{
   display:grid;
   grid-template-columns:repeat(4,1fr);
@@ -435,7 +408,6 @@ button:disabled{opacity:.55;cursor:wait;transform:none}
   font-variant-numeric:tabular-nums;
 }
 
-/* Butiran majlis */
 .butiran-grid{
   display:grid;
   gap:18px;
@@ -448,7 +420,6 @@ button:disabled{opacity:.55;cursor:wait;transform:none}
   font-weight:600;
 }
 
-/* Borang RSVP & Ucapan */
 form{
   display:grid;
   gap:16px;
@@ -484,7 +455,6 @@ input:focus,select:focus,textarea:focus{
 }
 form button{justify-self:center;margin-top:8px}
 
-/* Statistik */
 .stat{
   display:grid;
   grid-template-columns:repeat(2,1fr);
@@ -509,14 +479,6 @@ form button{justify-self:center;margin-top:8px}
   line-height:1.1;
   margin-bottom:6px;
 }
-.stat b{
-  display:block;
-  font-size:2.3rem;
-  font-weight:500;
-  color:var(--gold-light);
-  line-height:1.1;
-  margin-bottom:4px;
-}
 
 .status{
   min-height:1.5em;
@@ -527,7 +489,6 @@ form button{justify-self:center;margin-top:8px}
 }
 section.gelap .status{color:var(--gold-light)}
 
-/* Senarai Ucapan */
 #senarai{
   list-style:none;
   max-height:420px;
@@ -559,7 +520,6 @@ section.gelap .status{color:var(--gold-light)}
   padding-bottom:4px;
 }
 
-/* Peta & Gambar */
 iframe{
   width:100%;
   height:260px;
@@ -576,7 +536,6 @@ iframe{
   box-shadow:0 14px 32px rgba(0,0,0,.32);
 }
 
-/* Hubungi Kami */
 .kenalan-kad{
   padding:16px 0;
   border-bottom:1px solid rgba(212,180,117,.25);
@@ -588,7 +547,6 @@ iframe{
   color:var(--gold-light);
 }
 
-/* Butang Muzik terapung dengan equalizer animasi */
 #muzik{
   position:fixed;
   right:16px;
@@ -649,7 +607,6 @@ iframe{
 
 <canvas id="stardust" aria-hidden="true"></canvas>
 
-<!-- Kulit Pembukaan -->
 <div id="kulit">
   <div class="monogram" aria-hidden="true">A&amp;A</div>
   <p class="sub">Walimatulurus</p>
@@ -660,16 +617,14 @@ iframe{
 </div>
 
 <main>
-<div id="demo" hidden>MOD PERCUBAAN: RSVP dan ucapan disimpan dalam pelayar ini sahaja.</div>
+<div id="demo" hidden>MOD PERCUBAAN: RSVP dan ucapan belum dihantar kepada keluarga. Sambungkan Firebase dahulu.</div>
 
-<!-- 1. Kad Utama -->
 <section>
   <div class="kad reveal">
     <p class="arab" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
     <p class="arab" lang="ar">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
     <p class="kecil">(Surah Ar-Rum, 30:21)</p>
 
-    <!-- Lambang Celestial Monoline Emas -->
     <svg class="crest" viewBox="0 0 120 72" fill="none" aria-hidden="true">
       <path d="M12 64 Q60 -6 108 64" stroke="#d4b475" stroke-width="0.9" opacity="0.6"/>
       <path d="M22 64 Q60 6 98 64" stroke="#d4b475" stroke-width="0.7" opacity="0.4"/>
@@ -691,7 +646,6 @@ iframe{
   </div>
 </section>
 
-<!-- 2. Menghitung Hari -->
 <section class="gelap">
   <div class="panel-kaca reveal">
     <p class="label-atas">Detik Yang Dinanti</p>
@@ -703,7 +657,6 @@ iframe{
   </div>
 </section>
 
-<!-- 3. Butiran Majlis -->
 <section>
   <div class="reveal">
     <p class="label-atas">Atur Cara &amp; Tarikh</p>
@@ -722,7 +675,6 @@ iframe{
   </div>
 </section>
 
-<!-- 4. Lokasi -->
 <section class="gelap">
   <div class="reveal">
     <p class="label-atas">Destinasi Majlis</p>
@@ -737,7 +689,6 @@ iframe{
   </div>
 </section>
 
-<!-- 5. RSVP -->
 <section>
   <div class="reveal">
     <p class="label-atas">Pengesahan Kehadiran</p>
@@ -752,7 +703,6 @@ iframe{
   </div>
 </section>
 
-<!-- 6. Statistik -->
 <section class="gelap">
   <div class="panel-kaca reveal">
     <p class="label-atas">Ringkasan Tetamu</p>
@@ -766,7 +716,6 @@ iframe{
   </div>
 </section>
 
-<!-- 7. Ucapan & Doa -->
 <section>
   <div class="reveal">
     <p class="label-atas">Bingkisan Kata</p>
@@ -781,7 +730,6 @@ iframe{
   </div>
 </section>
 
-<!-- 8. Hubungi Kami -->
 <section class="gelap">
   <div class="panel-kaca reveal">
     <p class="label-atas">Pertanyaan Lanjut</p>
@@ -801,7 +749,6 @@ iframe{
   </div>
 </section>
 
-<!-- 9. Penutup & Doa -->
 <section>
   <div class="reveal">
     <p class="arab" lang="ar">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
@@ -814,36 +761,31 @@ iframe{
 </section>
 </main>
 
-<!-- Butang Muzik Terapung -->
 <button id="muzik" aria-label="Main atau henti muzik latar">
   <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
   <span id="muzikTeks">Muzik</span>
 </button>
-<audio id="lagu" src="واكتمَلتْ فرْحَتي – الكليب الرسمي _ (Official Video) – WAKTAMALAT FARHATI.mp3" loop preload="metadata"></audio>
+<audio id="lagu" src="muzik.mp3" loop preload="metadata"></audio>
 
 <script type="module">
-// =========================================================
-// 1) KONFIGURASI FIREBASE (Kosongkan untuk mod demo/preview)
-// Tampal konfigurasi Firebase sebenar anda di sini apabila siap:
-// =========================================================
 const firebaseConfig = {
-  projectId: ""
-};
+  apiKey: "AIzaSyCu8-ZzDGM0DVyYsDvjAIAG639-zsj-KOU",
+  authDomain: "walimatulurus-fe909.firebaseapp.com",
+  projectId: "walimatulurus-fe909",
+  storageBucket: "walimatulurus-fe909.firebasestorage.app",
+  messagingSenderId: "1010335553947",
+  appId: "1:1010335553947:web:19dcec6f4a99b5ec39293e"
+};[cite: 1]
 
 const $ = id => document.getElementById(id);
 const lagu = $('lagu'), muzikBtn = $('muzik'), muzikTeks = $('muzikTeks'), gambar = $('gambar');
 
-// =========================================================
-// 2) PENJANA MUZIK LATAR FAIRYTALE (Web Audio API Fallback)
-// Memainkan melodi harp / kotak muzik romantik jika muzik.mp3 tiada
-// =========================================================
 let audioCtx = null, synthTimer = null, sedangMain = false, gunaMp3 = false;
 
 lagu.addEventListener('canplay', () => { gunaMp3 = true; });
 lagu.addEventListener('error', () => { gunaMp3 = false; });
 
 const melodi = [
-  // Cmaj7 - Am7 - Fmaj7 - Gsus4/G (arpeggio romantik ala fairytale)
   [261.63, 329.63, 392.00, 493.88, 523.25, 493.88, 392.00, 329.63],
   [220.00, 261.63, 329.63, 392.00, 440.00, 392.00, 329.63, 261.63],
   [174.61, 220.00, 261.63, 329.63, 349.23, 329.63, 261.63, 220.00],
@@ -860,7 +802,7 @@ function mainNota(freq, dur, vol) {
   osc.type = 'sine';
   osc2.type = 'triangle';
   osc.frequency.setValueAtTime(freq, now);
-  osc2.frequency.setValueAtTime(freq * 2, now); // harmonik lembut kotak muzik
+  osc2.frequency.setValueAtTime(freq * 2, now);
 
   const g2 = audioCtx.createGain();
   g2.gain.setValueAtTime(0.08, now);
@@ -892,7 +834,7 @@ function mulaSynth() {
     const chord = melodi[barIdx];
     const freq = chord[noteIdx];
     mainNota(freq, 2.2, 0.06);
-    if (noteIdx === 0) mainNota(freq / 2, 4.0, 0.045); // bass lembut
+    if (noteIdx === 0) mainNota(freq / 2, 4.0, 0.045);
     noteIdx++;
     if (noteIdx >= chord.length) {
       noteIdx = 0;
@@ -941,9 +883,6 @@ $('buka').onclick = () => {
 const adaGambar = () => gambar.hidden = false;
 gambar.complete && gambar.naturalWidth ? adaGambar() : gambar.addEventListener('load', adaGambar);
 
-// =========================================================
-// 3) DEBU EMAS / STARDUST CANVAS
-// =========================================================
 const cv = $('stardust'), ctx = cv.getContext('2d');
 let w, h, zarah = [];
 function saizCanvas() {
@@ -980,17 +919,11 @@ function lukisZarah() {
 }
 if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) lukisZarah();
 
-// =========================================================
-// 4) SCROLL REVEAL ANIMATION
-// =========================================================
 const obs = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('nampak'); });
 }, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
 
-// =========================================================
-// 5) KIRA DETIK & KALENDAR .ICS
-// =========================================================
 const sasaran = new Date('2027-01-30T11:00:00+08:00').getTime();
 function kira() {
   const beza = sasaran - Date.now();
@@ -1014,9 +947,6 @@ $('kalendar').onclick = () => {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 };
 
-// =========================================================
-// 6) RSVP, STATISTIK & UCAPAN (MOD DEMO / FIREBASE)
-// =========================================================
 function papar(list) {
   $('sUcapan').textContent = list.length;
   $('senarai').replaceChildren(...list.map(u => {
@@ -1055,6 +985,23 @@ async function sediakan() {
     };
     return;
   }
+  const v = 'https://www.gstatic.com/firebasejs/10.12.2/';
+  const [{initializeApp}, fs] = await Promise.all([import(v + 'firebase-app.js'), import(v + 'firebase-firestore.js')]);
+  const db = fs.getFirestore(initializeApp(firebaseConfig));
+  simpan = (koleksi, data) => {
+    const masa = fs.serverTimestamp();
+    if (koleksi !== 'rsvp') return fs.addDoc(fs.collection(db, koleksi), {...data, masa});
+    const kumpulan = fs.writeBatch(db);
+    kumpulan.set(fs.doc(fs.collection(db, 'rsvp')), {...data, masa});
+    kumpulan.set(fs.doc(fs.collection(db, 'kiraan')), {hadir: data.hadir, bilangan: data.bilangan, masa});
+    return kumpulan.commit();
+  };
+  fs.onSnapshot(fs.collection(db, 'kiraan'), snap => statistik(snap.docs.map(d => d.data())), () => {});
+  fs.onSnapshot(
+    fs.query(fs.collection(db, 'wishes'), fs.orderBy('masa', 'desc')),
+    snap => papar(snap.docs.map(d => d.data())),
+    () => $('ucapan').querySelector('.status').textContent = 'Ucapan tidak dapat dipaparkan buat masa ini.'
+  );
 }
 const sedia = sediakan();
 
@@ -1069,7 +1016,7 @@ function borang(form, koleksi, ambil, berjaya) {
       await sedia;
       await simpan(koleksi, data);
       form.reset(); form.dispatchEvent(new Event('change'));
-      status.textContent = firebaseConfig.projectId ? berjaya : 'Mod percubaan: berjaya disimpan dalam pratonton.';
+      status.textContent = firebaseConfig.projectId ? berjaya : 'Mod percubaan: tidak dihantar kepada keluarga.';
     } catch {
       status.textContent = 'Gagal dihantar. Sila cuba lagi.';
     }
@@ -1090,3 +1037,6 @@ $('rsvp').addEventListener('change', () => {
 </script>
 </body>
 </html>
+```[cite: 1]
+
+Selepas *upload* fail ini ke hosting, **namakan semula fail MP3 anda kepada `muzik.mp3`** (letak sebaris dengan `index.html`), kemudian buka semula di *incognito* untuk pastikan tiada lagi banner mod percubaan.
